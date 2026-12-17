@@ -1,0 +1,29 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Winning Run Suzuka Grand Prix",
+  "system": "Arcade",
+  "type": "recomp",
+  "project": "winning-run-collection",
+  "status": "in-progress",
+  "targets": [
+    "Linux"
+  ],
+  "original": {
+    "revision": "winrungp"
+  },
+  "toolchain": "namco2x-decompile-custom",
+  "approach": "Builds three System 21 CPU programs for this set using Ghidra and the upstream translator.",
+  "maintainers": [
+    {
+      "name": "Cyberbonzo",
+      "link": "https://github.com/Cyberbonzo"
+    }
+  ],
+  "links": [
+    {
+      "label": "namco2x-decompile-custom",
+      "url": "https://github.com/andrewmac1111/namco2x-decompile-custom"
+    }
+  ],
+  "notes": "Part of Winning Run Collection. Requires a matching set and shared C65 firmware. Widescreen racing retains the original simulation timing."
+}
